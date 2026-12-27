@@ -18,3 +18,15 @@ id_ed25519*
 
 # local tool settings
 .claude/settings.local.json
+
+# >>> secrets guard (pipelines rollout) >>>
+!.env.example
+*.p8
+.netrc
+*.kdbx
+secrets.json
+secrets.yml
+secrets.yaml
+secrets.env
+secrets.toml
+# <<< secrets guard (pipelines rollout) <<<
